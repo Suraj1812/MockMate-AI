@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Interview Practice">
+  <rect width="180" height="180" rx="42" fill="#2563eb"/>
+  <path d="M50 55h80a12 12 0 0 1 12 12v39a12 12 0 0 1-12 12H92l-27 20v-20H50a12 12 0 0 1-12-12V67a12 12 0 0 1 12-12Z" fill="#fff"/>
+  <path d="M64 78h52M64 99h34" stroke="#2563eb" stroke-width="12" stroke-linecap="round"/>
+</svg>

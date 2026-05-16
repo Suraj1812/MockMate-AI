@@ -1,0 +1,6 @@
+node_modules
+client/dist
+server/.local-data
+.git
+.env
+npm-debug.log*
